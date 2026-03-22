@@ -1,0 +1,3 @@
+Create a number of kvm vms on a new aws bare metal machine. 
+Should be Rocky8 OS.
+Produce a bash or python script to implement
